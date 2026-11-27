@@ -15,6 +15,8 @@ Here are the functions of this app:
 
 that's about it, but this app may be updated for a wider variety of features later on.
 
+by the way, the app Lively Wallpapers is NEEDED for the animated wallpapers to function.
+
 Thanks for reading this, and I hope you enjoy this app!
 
 NOTE: this app does NOT run as a traditional .exe file, and instead runs through Windows PowerShell, therefore running through a BATCH file. This means it will most likely be flagged by antivirus programs on your computer, but it is in fact safe.
